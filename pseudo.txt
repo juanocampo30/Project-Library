@@ -1,0 +1,11 @@
+1-cada "tarjeta de libro" va a tener el autor, titulo, numero de paginas,
+si ha sido leido o no.
+2-Esta vez si vamos a poner algo que al hacer click sobre el boton agregar
+libro abra una pestana donde poner la info y al hacer agregar se cierre
+3-Agregar un boton en cada tarjeta libro que permita remover el libro
+4-Agregar un boton en cada tarjeta libro que permita cambiar el read status
+
+
+tenemos un problema que es que al hacer click en remover o cambiar status a veces no da el click
+creo que el problema esta en la parte de que estoy obteniendo el parentelement, osea debo
+estarlo obteniendo de una forma que no es la correcta.
