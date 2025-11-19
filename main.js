@@ -99,9 +99,9 @@ function displayBooks() {
         changeStatusButton.textContent = 'Change Status';
         changeStatusButton.addEventListener('click', changeStatus);
         bookCard.id = bookObject.id;
-        bookCardTitle.textContent = bookObject.title;
-        bookCardAuthor.textContent = bookObject.author;
-        bookCardPages.textContent = bookObject.pages;
+        bookCardTitle.textContent = `Book title: ${bookObject.title}`;
+        bookCardAuthor.textContent = `Book author: ${bookObject.author}`;
+        bookCardPages.textContent = `Number of pages: ${bookObject.pages}`;
         if (bookObject.readOrNot === 'Yes') {
             bookCardReadOrNot.textContent = 'I have read this book';
         } else if (bookObject.readOrNot === 'No') {
